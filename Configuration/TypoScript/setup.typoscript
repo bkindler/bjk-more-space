@@ -1,0 +1,16 @@
+tt_content.bjkmorespace_spacer =< lib.contentElement
+tt_content.bjkmorespace_spacer {
+    templateName = Spacer
+
+    templateRootPaths {
+        100 = EXT:bjk_more_space/Resources/Private/Templates/
+    }
+    partialRootPaths {
+        100 = EXT:bjk_more_space/Resources/Private/Partials/
+    }
+    layoutRootPaths {
+        100 = EXT:bjk_more_space/Resources/Private/Layouts/
+    }
+}
+
+page.includeCSS.bjkMoreSpace = EXT:bjk_more_space/Resources/Public/Css/more-space.css

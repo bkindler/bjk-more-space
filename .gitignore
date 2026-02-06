@@ -1,0 +1,6 @@
+.DS_Store
+.Build/
+.php-cs-fixer.cache
+vendor/
+node_modules/
+var/

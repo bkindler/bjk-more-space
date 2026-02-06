@@ -1,0 +1,28 @@
+{
+    "name": "bkindler/bjk-more-space",
+    "type": "typo3-cms-extension",
+    "description": "A vertical spacer content element with a visual slider control in the backend to define pixel-based spacing.",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Björn Kindler",
+            "email": "info@kindler-webservices.de"
+        }
+    ],
+    "require": {
+        "typo3/cms-core": "^11.5 || ^12.4 || ^13.0 || ^14.0",
+        "typo3/cms-fluid": "^11.5 || ^12.4 || ^13.0 || ^14.0",
+        "typo3/cms-frontend": "^11.5 || ^12.4 || ^13.0 || ^14.0",
+        "typo3/cms-fluid-styled-content": "^11.5 || ^12.4 || ^13.0 || ^14.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "BKindler\\BjkMoreSpace\\": "Classes/"
+        }
+    },
+    "extra": {
+        "typo3/cms": {
+            "extension-key": "bjk_more_space"
+        }
+    }
+}

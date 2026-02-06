@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+    <file source-language="en" target-language="es" datatype="plaintext" original="messages" date="2025-01-01T00:00:00Z" product-name="bjk_more_space">
+        <header/>
+        <body>
+            <trans-unit id="content_element.title" resname="content_element.title">
+                <source>More Space</source>
+                <target>Más espacio</target>
+            </trans-unit>
+            <trans-unit id="content_element.description" resname="content_element.description">
+                <source>Adds a vertical spacer with adjustable pixel height.</source>
+                <target>Añade un espaciador vertical con altura ajustable en píxeles.</target>
+            </trans-unit>
+            <trans-unit id="field.height" resname="field.height">
+                <source>Space Height (px)</source>
+                <target>Altura del espacio (px)</target>
+            </trans-unit>
+        </body>
+    </file>
+</xliff>

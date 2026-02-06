@@ -1,0 +1,13 @@
+mod.wizards.newContentElement.wizardItems {
+    common.elements {
+        bjkmorespace_spacer {
+            iconIdentifier = content-more-space
+            title = LLL:EXT:bjk_more_space/Resources/Private/Language/locallang.xlf:content_element.title
+            description = LLL:EXT:bjk_more_space/Resources/Private/Language/locallang.xlf:content_element.description
+            tt_content_defValues {
+                CType = bjkmorespace_spacer
+            }
+        }
+    }
+    common.show := addToList(bjkmorespace_spacer)
+}
