@@ -137,3 +137,7 @@ This extension is licensed under the [GNU General Public License v2.0 or later](
 **Björn Kindler**
 - Email: info@kindler-webservices.de
 - GitHub: [@bkindler](https://github.com/bkindler)
+
+---
+
+*You need space? Here it is.* 😉
